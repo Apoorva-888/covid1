@@ -1,0 +1,11 @@
+country,country_code,continent,population,indicator,daily_count,date,rate_14_day,source
+Italy,ITA,Europe,60461826,confirmed cases,120,2020-03-01,5.2,National Health Agency
+Spain,ESP,Europe,46754778,deaths,5,2020-03-01,0.3,National Health Agency
+Germany,DEU,Europe,83166711,confirmed cases,90,2020-03-01,1.8,Robert Koch Institute
+France,FRA,Europe,65273511,deaths,3,2020-03-01,0.2,Santé Publique France
+Brazil,BRA,South America,212559417,confirmed cases,50,2020-03-01,0.4,Ministry of Health
+India,IND,Asia,1380004385,confirmed cases,15,2020-03-01,0.01,Ministry of Health
+United States,USA,North America,331002651,deaths,7,2020-03-01,0.5,CDC
+Russia,RUS,Europe,145934462,confirmed cases,40,2020-03-01,0.3,Rospotrebnadzor
+South Africa,ZAF,Africa,59308690,confirmed cases,2,2020-03-01,0.02,NICD
+Australia,AUS,Oceania,25499884,deaths,0,2020-03-01,0,Department of Health
